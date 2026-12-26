@@ -2,7 +2,7 @@
 
 ## Production at a high level
 
-The full clickngoal product uses a React/TypeScript web interface, a Fastify API and PostgreSQL. PWA and Android share the web UI. Kotlin is a thin Android shell for platform integrations rather than a second implementation of business logic.
+The full Click'n'Goal product uses a React/TypeScript web interface, a Fastify API and PostgreSQL. PWA and Android share the web UI. Kotlin is a thin Android shell for platform integrations rather than a second implementation of business logic.
 
 Authentication, authorization, privacy checks and shared data belong on the server. The private service implementation and deployment topology are outside this public repository. Client-side checks are never enough to protect accounts or private goals.
 

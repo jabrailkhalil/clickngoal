@@ -1,6 +1,6 @@
 {
   "name": "clickngoal-community", "version": "0.1.0", "private": true,
-  "description": "Open-source foundation and local community demo for the clickngoal social goal tracker",
+  "description": "Open-source foundation and local community demo for the Click'n'Goal social goal tracker",
   "type": "module", "license": "MIT",
   "homepage": "https://jabrailkhalil.github.io/clickngoal/",
   "repository": {"type": "git", "url": "https://github.com/jabrailkhalil/clickngoal.git"},

@@ -1,6 +1,6 @@
 # Product guide
 
-## Hosted clickngoal
+## Hosted Click'n'Goal
 
 The hosted service at https://goal.clickn.dev/ brings goals and social progress into one place. A profile can contain personal or shared goals. A progress entry can record a result, while a saved calendar mark identifies a completed day. Selecting a date is navigation, not completion. A note and a completion mark have distinct meanings.
 

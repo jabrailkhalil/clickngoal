@@ -1,4 +1,4 @@
-clickngoal public web demo — foundation 0.1.0
+Click'n'Goal public web demo — foundation 0.1.0
 
 This is a local example of the MIT open foundation, not the complete hosted social network.
 Fictional community posts are examples. Changes stay in this browser's local storage.

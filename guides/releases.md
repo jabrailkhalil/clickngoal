@@ -32,7 +32,7 @@ The official **1.0.52+ Android APK** includes an updater. Install 1.0.52 once fr
 1. On opening the app, it checks the public latest stable GitHub Release at most once daily. No account token is sent to GitHub. Failed automatic checks back off for 15 minutes. A manual check is available under **Settings → Account & access → App & open source**.
 2. A new version offers **Download update**, with **Later** available. Checking metadata does not download an APK. Downloading the real asset contributes to GitHub's APK file-request counter.
 3. Before installation, the client verifies the GitHub SHA-256 digest, declared size, package ID, release version, increasing Android version code, and the permanent signing certificate. Only HTTPS downloads from specified GitHub release hosts are accepted.
-4. Tap **Install update** after download. Android may first ask to allow clickngoal to install unknown apps, then displays its installation confirmation. No silent installation or background APK download occurs.
+4. Tap **Install update** after download. Android may first ask to allow Click'n'Goal to install unknown apps, then displays its installation confirmation. No silent installation or background APK download occurs.
 5. If you cancel the installer, the verified cached APK can be used without downloading again. Installing a later version clears obsolete updater files. Android controls permission and installation.
 
 Downloads are file requests, not proof of installation or unique users. Web/PWA updates continue through the browser and do not need an APK.

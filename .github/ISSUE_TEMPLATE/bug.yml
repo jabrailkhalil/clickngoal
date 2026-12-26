@@ -1,5 +1,5 @@
 name: Bug report / Ошибка
-description: Reproducible problem in clickngoal or the public demo
+description: Reproducible problem in Click'n'Goal or the public demo
 body:
   - type: dropdown
     id: surface

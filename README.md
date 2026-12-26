@@ -1,6 +1,6 @@
-<p align="center"><img src="docs/assets/icon.png" width="72" height="72" alt="clickngoal"></p>
+<p align="center"><img src="docs/assets/icon.png" width="72" height="72" alt="Click'n'Goal"></p>
 
-# clickngoal — a social network for goals and daily progress
+# Click'n'Goal — a social network for goals and daily progress
 
 **Make progress, find your people, and build something together.**
 
@@ -13,7 +13,7 @@
 ![Web demo downloads](https://img.shields.io/github/downloads/jabrailkhalil/clickngoal/clickngoal-web.zip?label=Web%20demo%20downloads&displayAssetName=false)
 ![Source downloads](https://img.shields.io/github/downloads/jabrailkhalil/clickngoal/clickngoal-source.zip?label=Source%20downloads&displayAssetName=false)
 
-clickngoal combines a goal tracker, habit calendar and social network. Record a small daily step, see which goals still need attention today, share progress when you choose, and support people pursuing similar interests. The hosted application is available in Russian and English.
+Click'n'Goal combines a goal tracker, habit calendar and social network. Record a small daily step, see which goals still need attention today, share progress when you choose, and support people pursuing similar interests. The hosted application is available in Russian and English.
 
 ## Platforms and installation
 
@@ -47,7 +47,7 @@ See [the feature guide](guides/features.md) and [architecture](guides/architectu
 
 ## What is open source here?
 
-This repository is the **open-source foundation of clickngoal**, licensed under MIT. It contains real extracted application modules, tests, public domain types and a working local community demo. You can inspect, reuse, modify and contribute to this code.
+This repository is the **open-source foundation of Click'n'Goal**, licensed under MIT. It contains real extracted application modules, tests, public domain types and a working local community demo. You can inspect, reuse, modify and contribute to this code.
 
 The complete source of the hosted service is not published here. Its authentication backend, production database, moderation tooling, private features and infrastructure are outside this repository. Downloading the official Android binary does not grant an MIT license to unpublished source. The hosted service and binary are governed by the [application terms](https://goal.clickn.dev/terms.html) and [privacy policy](https://goal.clickn.dev/privacy.html).
 
